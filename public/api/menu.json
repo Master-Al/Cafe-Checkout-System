@@ -1,0 +1,81 @@
+{
+  "products": [
+    {
+      "id": "espresso",
+      "name": "Espresso",
+      "price": 3.25,
+      "category": "Drink",
+      "description": "Short pull with deep cocoa notes."
+    },
+    {
+      "id": "latte",
+      "name": "Latte",
+      "price": 4.5,
+      "category": "Drink",
+      "description": "Steamed milk with mellow espresso."
+    },
+    {
+      "id": "latte-duplicate",
+      "name": "Latte",
+      "price": 4.5,
+      "category": "Drink",
+      "description": "Duplicate entry included to test deduping."
+    },
+    {
+      "id": "cappuccino",
+      "name": "Cappuccino",
+      "price": 4.75,
+      "category": "Drink",
+      "description": "Velvety foam with toasted caramel notes."
+    },
+    {
+      "id": "cold-brew",
+      "name": "Cold Brew",
+      "price": 4.9,
+      "category": "Drink",
+      "description": "Slow-steeped and naturally chocolatey."
+    },
+    {
+      "id": "masala-chai",
+      "name": "Masala Chai",
+      "price": 4.15,
+      "category": "Drink",
+      "description": "Black tea with ginger, cinnamon, and milk."
+    },
+    {
+      "id": "croissant",
+      "name": "Butter Croissant",
+      "price": 3.8,
+      "category": "Pastry",
+      "description": "Laminated layers baked until shatteringly crisp."
+    },
+    {
+      "id": "croissant-duplicate",
+      "name": "Butter Croissant",
+      "price": 3.8,
+      "category": "Pastry",
+      "description": "Duplicate pastry entry included to test deduping."
+    },
+    {
+      "id": "blueberry-muffin",
+      "name": "Blueberry Muffin",
+      "price": 3.6,
+      "category": "Pastry",
+      "description": "Tender crumb filled with jammy berries."
+    },
+    {
+      "id": "banana-bread",
+      "name": "Banana Bread",
+      "price": 4.2,
+      "category": "Pastry",
+      "description": "Caramelized banana loaf slice with toasted walnuts."
+    },
+    {
+      "id": "orange-cardamom-scone",
+      "name": "Orange Cardamom Scone",
+      "price": 3.95,
+      "category": "Pastry",
+      "description": "Bright citrus glaze over a fragrant, buttery crumb."
+    }
+  ]
+}
